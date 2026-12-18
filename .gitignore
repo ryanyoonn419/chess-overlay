@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+
+# Downloaded by setup.bat
+bin/
+
+# Made by build.bat
+build/
+dist/
+*.spec
+
+# Made while running (lost.png can show your screen)
+calibration.npz
+*.tmp.npz
+overlay.log
+lost.png
+
+# Local leftovers, replaced by README.md
+old-version/
+README-WINDOWS.txt
+README-technical.md

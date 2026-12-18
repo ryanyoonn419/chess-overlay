@@ -1,0 +1,4 @@
+chess
+mss>=10.2
+numpy
+PyQt6
